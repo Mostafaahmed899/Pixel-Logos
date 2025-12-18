@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pixel Logos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="top-right">
+      <button id="modeToggle">Dark Mode</button>
+    </div>
+
+    <header class="header">
+      <h1 class="fade-in">Pixel Logos</h1>
+      <p class="fade-in">Expert Logo Designer & Brand Identity Specialist</p>
+      <a href="#order" class="order-btn fade-in">Order a Logo</a>
+    </header>
+
+    <section class="grid-two fade-in">
+      <div class="card">
+        <h2>About Me</h2>
+        <p>
+          I specialize in creating high-impact visual identities through complex
+          geometric patterns, minimalist abstracts, and custom typography.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+          <li>✔ Geometric Logo Design</li>
+          <li>✔ Brand Identity Systems</li>
+          <li>✔ Vector Illustration</li>
+          <li>✔ Typography & Layout</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="projects fade-in">
+      <h2>Featured Portfolio</h2>
+      <div id="projectsGrid" class="grid-three"></div>
+    </section>
+
+    <section id="order" class="card fade-in order-section">
+      <h2>Order Your Logo</h2>
+      <p>
+        Ready to build a strong brand identity?  
+        Contact me now and let’s create something unique for your brand.
+      </p>
+
+      <div class="order-buttons">
+        <a href="https://wa.me/201282978503" target="_blank" class="order-btn whatsapp">
+          Order via WhatsApp
+        </a>
+        <a href="https://www.fiverr.com/s/ak28oyK" target="_blank" class="order-btn fiverr">
+          Order via Fiverr
+        </a>
+        <a href="mailto:mosatafaahmed845@gmail.com" class="order-btn outline">
+          Order by Email
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 Mostafa Ahmed — All Rights Reserved
+    </footer>
+
+  </div>
+
+  <div id="modal" class="modal hidden" onclick="closeModal()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h3 id="modalTitle"></h3>
+        <button class="close-btn" onclick="closeModal()">&times;</button>
+      </div>
+      <div class="modal-body">
+        <img id="modalImg" />
+        <p id="modalDesc"></p>
+        <div class="modal-order-links">
+          <a id="modalWhatsApp" href="#" target="_blank" class="order-btn whatsapp">WhatsApp</a>
+          <a href="https://www.fiverr.com/s/ak28oyK" target="_blank" class="order-btn fiverr">Fiverr</a>
+          <a id="modalEmail" href="#" class="order-btn outline">Email</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
